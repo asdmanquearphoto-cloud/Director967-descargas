@@ -1,0 +1,73 @@
+name: Enviar un error
+description: Algo no funciona en Director967
+title: "Error: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Esto es público.** Tapa claves, direcciones del chat y de las alertas, y nombres de personas.
+        No adjuntes el perfil de OBS, `service.json`, la colección de escenas ni `Copias de OBS`.
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué ha pasado y qué esperabas
+      description: Copia también el texto del aviso rojo, si ha salido.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para repetirlo
+      description: Uno por línea, desde que abres los programas.
+      placeholder: |
+        1. Abro OBS y después Director967.
+        2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: frecuencia
+    attributes:
+      label: ¿Se repite?
+      options:
+        - Siempre
+        - A veces
+        - Solo ha pasado una vez
+        - No lo he vuelto a probar
+    validations:
+      required: true
+  - type: textarea
+    id: capturas
+    attributes:
+      label: Capturas o vídeo
+      description: Arrástralos aquí. La ventana de Director967 entera y, si el fallo se ve en OBS, también OBS.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Director967
+      description: Sale abajo, en la ventana de preparación.
+      placeholder: "1.1.1"
+    validations:
+      required: true
+  - type: input
+    id: entorno
+    attributes:
+      label: Versión de Windows y de OBS
+      description: "La de OBS está en Ayuda > Acerca de."
+      placeholder: Windows 11, OBS 31.0
+  - type: dropdown
+    id: directo
+    attributes:
+      label: ¿Estabas en directo?
+      options:
+        - "No"
+        - "Sí"
+  - type: textarea
+    id: registro
+    attributes:
+      label: Líneas del registro
+      description: >-
+        Solo las de la hora del fallo, sin nombres de personas.
+        Windows + R, pega %APPDATA%\OBS-SimRacing-Director y abre director.log.
+      render: text
