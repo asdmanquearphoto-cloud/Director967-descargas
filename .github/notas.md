@@ -1,6 +1,6 @@
-- **Rótulos de piloto:** Los rótulos que crea Preparar OBS se llaman Piloto 01, 02, 03 y 04. En Rótulos se escribe el nombre de iRacing de cada uno.
-- **Tus rótulos:** Los que ya tengas en OBS no cambian.
-- **Vídeo de transición:** Ahora se queda puesto en OBS al terminar Preparar OBS.
-- **Orden de las escenas:** Las escenas nuevas salen en OBS del 01 al 11.
+- **Cámara:** Preparar OBS pone la cámara en su recuadro de la escena 02. Se elige en una lista al terminar.
+- **Sonido:** En un OBS sin escenas del equipo, separa el sonido de iRacing, Discord y Crew Chief, y silencia el resto del ordenador. Se puede desactivar.
+- **Grafismos que faltan:** Si ya tienes las escenas numeradas pero sin el grafismo del 967, lo puede añadir sin mover lo demás.
+- **Nombre del piloto:** En la app ya no sale «.png» detrás del nombre.
 
 Si ya tienes el programa, se actualiza solo al abrirlo. Si es la primera vez, sigue [las instrucciones](https://github.com/asdmanquearphoto-cloud/Director967-descargas#readme).
