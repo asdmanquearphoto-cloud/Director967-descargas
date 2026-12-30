@@ -1,6 +1,4 @@
-- **Cámara:** Preparar OBS pone la cámara en su recuadro de la escena 02. Se elige en una lista al terminar.
-- **Sonido:** En un OBS sin escenas del equipo, separa el sonido de iRacing, Discord y Crew Chief, y silencia el resto del ordenador. Se puede desactivar.
-- **Grafismos que faltan:** Si ya tienes las escenas numeradas pero sin el grafismo del 967, lo puede añadir sin mover lo demás.
-- **Nombre del piloto:** En la app ya no sale «.png» detrás del nombre.
+- **Overlays de iOverlay:** Preparar OBS puede añadir la clasificación, el mapa, el chat de Twitch y la tapa del garaje a Directo, Onboard y Repetición. Viene apagado.
+- **Qué hace falta:** Instalar iOverlay desde su página, tenerlo abierto al emitir y escribir en él tu canal de Twitch. Si lo abres después que OBS, el programa recarga los overlays.
 
 Si ya tienes el programa, se actualiza solo al abrirlo. Si es la primera vez, sigue [las instrucciones](https://github.com/asdmanquearphoto-cloud/Director967-descargas#readme).

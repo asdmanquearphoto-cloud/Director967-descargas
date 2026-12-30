@@ -2,7 +2,7 @@
 
 Cambia solo las escenas y los rótulos de OBS durante las carreras de iRacing.
 
-## [Descargar Director967 1.3.0](https://github.com/asdmanquearphoto-cloud/Director967-descargas/raw/main/Director967.exe)
+## [Descargar Director967 1.4.0](https://github.com/asdmanquearphoto-cloud/Director967-descargas/raw/main/Director967.exe)
 
 1. Guarda `Director967.exe` en una carpeta fija, por ejemplo `Documentos\Director967`.
 2. Ábrelo. Si Windows muestra un aviso azul, porque el programa no está firmado: **Más información > Ejecutar de todas formas**.
@@ -40,6 +40,7 @@ Con una buena explicación, el error se puede repetir y arreglar. Si estás en d
 
 ## Cambios de cada versión
 
+- [Versión 1.4.0](cambios/967_Cambios_Director967_v1.4.0.pdf)
 - [Versión 1.3.0](cambios/967_Cambios_Director967_v1.3.0.pdf)
 - [Versión 1.2.1](cambios/967_Cambios_Director967_v1.2.1.pdf)
 - [Versión 1.2.0](cambios/967_Cambios_Director967_v1.2.0.pdf)
@@ -47,4 +48,4 @@ Con una buena explicación, el error se puede repetir y arreglar. Si estás en d
 - [Versión 1.1.1](cambios/967_Cambios_Director967_v1.1.1.pdf)
 - [Versión 1.1.0](cambios/967_Cambios_Director967_v1.1.0.pdf)
 
-`Director967-1.3.0.exe` y `version.json` los usa el programa para actualizarse. No hace falta descargarlos.
+`Director967-1.4.0.exe` y `version.json` los usa el programa para actualizarse. No hace falta descargarlos.
