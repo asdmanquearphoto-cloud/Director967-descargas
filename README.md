@@ -12,9 +12,9 @@ Necesita Windows de 64 bits, OBS 28 o posterior e iRacing. Después se actualiza
 
 ## Guías
 
-- [Guía de instalación](guias/967_Guia_Instalacion_Director967_v0.6.pdf)
-- [Guía rápida](guias/967_Guia_Rapida_Director967_v0.3.pdf)
-- [Leyenda de mensajes](guias/967_Leyenda_Mensajes_Director967_v0.3.pdf)
+- [Guía de instalación](guias/967_Guia_Instalacion_Director967_v0.7.pdf)
+- [Guía rápida](guias/967_Guia_Rapida_Director967_v0.4.pdf)
+- [Leyenda de mensajes](guias/967_Leyenda_Mensajes_Director967_v0.4.pdf)
 
 ## Enviar un error
 
