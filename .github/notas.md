@@ -1,6 +1,6 @@
-- **Imágenes del equipo:** Preparar OBS crea las escenas con los grafismos del 967 y los cuatro rótulos de piloto.
-- **Más escenas:** También crea Radio, Boxes, Pausa, Resultado, Cierre, Limpia y Presentacion, si faltan. Se ponen a mano.
-- **Cuenta atrás:** La escena de inicio lleva una cuenta atrás de 5 minutos. Empieza al mostrar la escena.
-- **Transición del equipo:** Se añade a OBS el vídeo de transición. Se elige si usarlo.
+- **Rótulos de piloto:** Los rótulos que crea Preparar OBS se llaman Piloto 01, 02, 03 y 04. En Rótulos se escribe el nombre de iRacing de cada uno.
+- **Tus rótulos:** Los que ya tengas en OBS no cambian.
+- **Vídeo de transición:** Ahora se queda puesto en OBS al terminar Preparar OBS.
+- **Orden de las escenas:** Las escenas nuevas salen en OBS del 01 al 11.
 
 Si ya tienes el programa, se actualiza solo al abrirlo. Si es la primera vez, sigue [las instrucciones](https://github.com/asdmanquearphoto-cloud/Director967-descargas#readme).
