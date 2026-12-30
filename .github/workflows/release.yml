@@ -1,0 +1,31 @@
+# Cada vez que se publica una versión, la añade a Releases con su programa y su PDF de cambios.
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [version.json, .github/workflows/release.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crear la release si no existe
+        run: |
+          set -euo pipefail
+          version=$(jq -r .version version.json)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          echo "$(jq -r .sha256 version.json)  Director967.exe" | sha256sum --check
+          if gh release view "v$version" >/dev/null 2>&1; then
+            echo "La $version ya está en Releases."
+            exit 0
+          fi
+          gh release create "v$version" --target "$GITHUB_SHA" --latest \
+            --title "Director967 $version" --notes-file .github/notas.md \
+            Director967.exe "cambios/967_Cambios_Director967_v$version.pdf"
