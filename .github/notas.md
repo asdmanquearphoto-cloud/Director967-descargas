@@ -1,21 +1,6 @@
-- **Colección propia:** Preparar OBS trabaja en una colección de escenas nueva, «967 iRacing Team». Tus escenas de siempre no se tocan.
-- **Si algo ha cambiado:** Al repetir Preparar OBS se revisan todas las escenas. Si hay cambios, te pregunta: cambiar todo o solo añadir lo que falte.
-- **Tus fotos:** La página Ventana ahora es Configuración. Ahí puedes añadir, cambiar o quitar fotos de la escena de inicio. Se recortan solas.
-- **Micrófono:** Preparar OBS pide tu micrófono al empezar y lo pone en todas las escenas del equipo.
-- **Atenuación:** El sonido de iRacing baja solo cuando hablas tú o alguien en Discord. Se puede desactivar. Los filtros que ya tengas no cambian.
-- **Todo en carpetas:** En las escenas nuevas, el sonido, el vídeo, los overlays y el grafismo van cada uno en su carpeta. Las escenas que ya tengas no cambian.
-- **Escena de inicio:** Nueva, con la animación del equipo y una galería de fotos en movimiento, en orden aleatorio. Las fotos del equipo llegan solas.
-- **Al empezar:** Preparar OBS deja puesta la escena de inicio, sin sonido. Al pasar a otra escena vuelve.
-- **Cuenta atrás:** Se cambia en Escenas o en la vista de directo, también en marcha. Empieza al salir la escena de inicio y al empezar a emitir.
-- **¿Quién eres?:** Preparar OBS te lo pregunta y pone tu nombre en el marco de la cámara. Si no quieres cámara, se apaga ahí mismo.
-- **Nombre del piloto:** Se escribe solo con el nombre de quien conduce, y se va si no hay nadie en el coche. Si ya tenías tus rótulos, siguen como estaban.
-- **Datos en Onboard:** El rótulo de la escena 03 cambia cada 10 segundos: posición general, de clase, vuelta y, si la carrera es por tiempo, el tiempo.
-- **Escenas 04 a 07:** Boxes, Pausa, Resultado y Cierre llevan la animación y las fotos del inicio, y no tienen sonido. Radio ya no se crea.
-- **Escenas seguidas:** Sin huecos, de la 01 a la 10. Repetición ahora es la 08. Las que ya tengas solo cambian de número con «Cambiar todo».
-- **Grafismos al día:** Si el equipo cambia un grafismo, llega solo a tu OBS, nunca en directo. Los que hayas puesto tú no cambian.
-- **Rótulos y overlays:** El rótulo del piloto ya no tapa la clasificación ni el chat de iOverlay. El mapa ya no se pone: se usa el de iRacing.
-- **Audios silenciados:** Si en el mezclador de OBS hay algo silenciado, Preparar OBS lo respeta y te lo dice al terminar.
-- **Arreglos:** Reconoce OBS aunque el ordenador esté muy cargado, y no recarga los overlays de iOverlay mientras grabas.
-- **Al actualizar:** La primera vez que abras Preparar OBS te pedirá cerrar OBS y abrirlo otra vez.
+- **Tres pantallas:** Si juegas con tres pantallas, también con NVIDIA Surround o AMD Eyefinity, en OBS sale solo la central, a 16:9 y sin deformar.
+- **Se pone solo:** Con OBS abierto, abre iRacing antes de emitir y el recorte queda puesto en todas las escenas. En directo no se toca.
+- **Elegir otra:** En Configuración puedes emitir la izquierda, la derecha o la imagen entera. Con una sola pantalla no cambia nada.
+- **Arreglos:** El resumen de Preparar OBS se lee mejor cuando alguna escena cambia de número, y las fotos no se saltan ninguna.
 
 Si ya tienes el programa, se actualiza solo al abrirlo. Si es la primera vez, sigue [las instrucciones](https://github.com/asdmanquearphoto-cloud/Director967-descargas#readme).
